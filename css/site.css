@@ -84,4 +84,3 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-betwee
 @media(max-width:860px){.hero,.doors,.split,.two{grid-template-columns:minmax(0,1fr)}.groups{columns:1}.strips{height:260px}}
 @media(max-width:520px){.strips a:nth-child(n+3){display:none}.pub{grid-template-columns:minmax(0,1fr)}.net .n text{font-size:15px}}
 @media(max-width:520px){nav.main{gap:0 15px}nav.main a{font-size:16px}.bar strong{flex-basis:100%}.jump{gap:0 14px}}
-.me{display:block;width:clamp(150px,19vw,250px);border-radius:4px;margin-bottom:28px}
