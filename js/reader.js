@@ -6,7 +6,7 @@
   const show = i => {
     at = i; const a = all[i];
     title.textContent = a.textContent; dl.href = a.href; prev.disabled = i === 0; next.disabled = i === all.length - 1;
-    pages.replaceChildren(...a.dataset.p.split(" ").map((wh, k) => { const [w, h] = wh.split("x"), m = new Image(+w, +h); m.src = `img/notes/${a.dataset.n}-${k + 1}.webp`; m.alt = `${a.textContent}, handwritten page ${k + 1}. Download the PDF for a copy to keep.`; m.style.maxWidth = Math.min(w, 860) + "px"; return m; }));
+    pages.replaceChildren(...a.dataset.p.split(" ").map((wh, k) => { const [w, h] = wh.split("x"), m = new Image(+w, +h); m.src = `img/notes/${a.dataset.n}-${k + 1}.webp`; m.alt = `${a.textContent}, ${a.dataset.k || "handwritten"} page ${k + 1}. Download the PDF for a copy to keep.`; m.style.maxWidth = Math.min(w, 860) + "px"; return m; }));
     history.replaceState(null, "", "#" + a.id);
     if (!d.open) d.showModal(); d.scrollTop = 0;
   };
